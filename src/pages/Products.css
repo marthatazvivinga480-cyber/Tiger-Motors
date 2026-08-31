@@ -1,0 +1,1539 @@
+/* =========================================================
+   TIGER MOTORS — PRODUCTS PAGE
+   ========================================================= */
+
+.products-page {
+  --tm-black: #080808;
+  --tm-dark: #111111;
+  --tm-card: #292929;
+  --tm-card-dark: #181818;
+  --tm-orange: #ff4d00;
+  --tm-orange-hover: #ff6500;
+  --tm-white: #ffffff;
+  --tm-muted: #b5b5b5;
+  --tm-border: rgba(255, 255, 255, 0.12);
+
+  width: 100%;
+  min-height: 100vh;
+
+  background: var(--tm-black);
+  color: var(--tm-white);
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  overflow-x: hidden;
+}
+
+
+/* =========================================================
+   HERO SECTION
+   ========================================================= */
+
+.products-hero {
+  position: relative;
+
+  width: 100%;
+  min-height: 850px;
+  overflow: hidden;
+   background-size: cover;
+  box-sizing: border-box;
+  
+  background-position: center;
+  
+
+  background: #17191d;
+}
+
+/* .hero {
+  position: relative;
+  width: 100%;
+  min-height: 720px;
+  margin: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  background-image: url("/hero-img.jpg.png");
+  background-size: cover;
+  background-position: center;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+ */
+
+/* =========================================================
+   HERO IMAGE
+   ========================================================= */
+
+.products-hero-image {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 1;
+
+  overflow: hidden;
+}
+
+.products-hero-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  /*
+    Contain keeps the original proportions
+    and prevents unwanted cropping.
+  */
+  object-fit: contain;
+  object-position: center center;
+}
+
+
+/* =========================================================
+   HERO OVERLAY
+   ========================================================= */
+
+.products-hero-overlay {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 2;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.04) 0%,
+      rgba(0, 0, 0, 0.08) 50%,
+      rgba(0, 0, 0, 0.40) 100%
+    );
+}
+
+
+/* =========================================================
+   NAVBAR OVER HERO
+   ========================================================= */
+
+.products-page .navbar {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+  right: 0;
+
+  z-index: 20;
+
+  background: transparent;
+}
+
+
+/* =========================================================
+   HERO CONTENT
+   ========================================================= */
+
+.products-hero-content {
+  position: absolute;
+
+  left: 6%;
+  bottom: 45px;
+
+  z-index: 5;
+
+  width: 360px;
+  max-width: 45%;
+
+  padding: 0;
+
+  text-align: left;
+}
+
+
+.hero-text h1 {
+  margin: 0 0 10px;
+
+  color: #ffffff;
+
+  font-size: 25px;
+  font-weight: 700;
+
+  line-height: 1.05;
+
+  letter-spacing: 0;
+
+  text-transform: uppercase;
+}
+
+
+.hero-text p {
+  margin: 0;
+
+  max-width: 310px;
+
+  color: #ffffff;
+
+  font-size: 10px;
+
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   FIND YOUR CAR
+   ========================================================= */
+
+.find-car-button {
+  position: absolute;
+
+  right: 6%;
+  bottom: 40px;
+
+  z-index: 6;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  min-width: 70px;
+
+  padding: 0;
+
+  color: #ffffff;
+
+  background: transparent;
+
+  border: none;
+
+  cursor: pointer;
+
+  text-transform: uppercase;
+
+  transition: transform 0.25s ease;
+}
+
+
+.find-car-button:hover {
+  background: transparent;
+
+  color: #ffffff;
+
+  transform: translateY(-4px);
+}
+
+
+.find-car-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  margin-bottom: 5px;
+
+  border: 1px solid #ffffff;
+
+  border-radius: 50%;
+
+  animation: bounce 2s infinite;
+}
+
+
+.find-car-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+
+.find-car-text {
+  font-size: 7px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.02em;
+
+  white-space: nowrap;
+}
+
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+
+/* =========================================================
+   FEATURED VEHICLES SECTION
+   ========================================================= */
+
+.featured-section {
+  width: 100%;
+
+  padding: 58px 5% 55px;
+
+  background: #080808;
+}
+
+
+.featured-title {
+  margin: 0 0 34px;
+
+  text-align: center;
+}
+
+
+.featured-title span {
+  display: inline-block;
+
+  color: #ffffff;
+
+  font-size: 17px;
+
+  font-weight: 700;
+
+  line-height: 1;
+
+  letter-spacing: 0.03em;
+
+  text-transform: uppercase;
+
+  background: none;
+
+  -webkit-text-fill-color: initial;
+}
+
+
+/* =========================================================
+   VEHICLE GRID
+   ========================================================= */
+
+.vehicle-grid {
+  width: min(920px, 100%);
+
+  margin: 0 auto 32px;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 26px 28px;
+}
+
+
+/* =========================================================
+   VEHICLE CARD
+   ========================================================= */
+
+.vehicle-card {
+  min-width: 0;
+
+  overflow: hidden;
+
+  background: #292929;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+
+.vehicle-card:hover {
+  background: #303030;
+
+  transform: translateY(-4px);
+}
+
+
+/* =========================================================
+   VEHICLE IMAGE
+   ========================================================= */
+
+.vehicle-image-wrapper {
+  width: 100%;
+
+  height: 125px;
+
+  overflow: hidden;
+
+  background: #1a1a1a;
+}
+
+
+.vehicle-image {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  transition: transform 0.35s ease;
+}
+
+
+.vehicle-card:hover .vehicle-image {
+  transform: scale(1.04);
+}
+
+
+/* =========================================================
+   VEHICLE INFORMATION
+   ========================================================= */
+
+.vehicle-card-content {
+  padding: 12px 12px 13px;
+}
+
+
+.vehicle-card-content h3 {
+  margin: 0 0 5px;
+
+  color: #ffffff;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  line-height: 1.2;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0;
+}
+
+
+.vehicle-description {
+  margin: 0 0 7px;
+
+  color: #ffffff;
+
+  font-size: 8px;
+
+  line-height: 1.3;
+}
+
+
+/* =========================================================
+   VEHICLE SPECIFICATIONS
+   ========================================================= */
+
+.vehicle-spec {
+  position: relative;
+
+  margin: 0 0 3px;
+
+  padding-left: 8px;
+
+  color: #d0d0d0;
+
+  font-size: 7px;
+
+  line-height: 1.35;
+}
+
+
+.vehicle-spec::before {
+  content: "•";
+
+  position: absolute;
+
+  left: 0;
+  top: 0;
+
+  color: #888888;
+}
+
+
+/* =========================================================
+   VEHICLE CARD BOTTOM
+   ========================================================= */
+
+.vehicle-card-bottom {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-top: 10px;
+
+  padding-top: 8px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+.vehicle-price {
+  display: flex;
+
+  flex-direction: row;
+
+  align-items: center;
+
+  gap: 4px;
+}
+
+
+.vehicle-price span {
+  color: #ffffff;
+
+  font-size: 6px;
+
+  font-weight: 700;
+
+  line-height: 1;
+}
+
+
+.vehicle-price strong {
+  color: var(--tm-orange);
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   VEHICLE DETAILS BUTTON
+   ========================================================= */
+
+.vehicle-details-button {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 5px;
+
+  min-height: 26px;
+
+  padding: 0 9px;
+
+  color: #ffffff;
+
+  background: var(--tm-orange);
+
+  border: 1px solid var(--tm-orange);
+
+  border-radius: 4px;
+
+  font-size: 6px;
+
+  font-weight: 700;
+
+  line-height: 1;
+
+  text-transform: uppercase;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+
+  transition: all 0.2s ease;
+}
+
+
+.vehicle-details-button:hover {
+  background: var(--tm-orange-hover);
+
+  border-color: var(--tm-orange-hover);
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   FEATURED SECTION BUTTONS
+   ========================================================= */
+
+.featured-buttons {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  flex-wrap: wrap;
+}
+
+
+.explore-models-button,
+.join-movement-button {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 7px;
+
+  min-height: 29px;
+
+  padding: 0 15px;
+
+  color: #ffffff;
+
+  background: var(--tm-orange);
+
+  border: 1px solid var(--tm-orange);
+
+  border-radius: 4px;
+
+  font-size: 6px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+
+.join-movement-button {
+  color: var(--tm-orange);
+
+  background: transparent;
+}
+
+
+.explore-models-button:hover,
+.join-movement-button:hover {
+  color: #ffffff;
+
+  background: var(--tm-orange);
+
+  border-color: var(--tm-orange);
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   LIMITED EDITION SECTION
+   ========================================================= */
+
+.limited-edition-section {
+  position: relative;
+
+  width: 100%;
+
+  min-height: 310px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 0.9fr 1.6fr;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 45px 5%;
+
+  overflow: hidden;
+
+  background: #080808;
+}
+
+
+/* =========================================================
+   DIAGONAL BACKGROUND
+   ========================================================= */
+
+.limited-edition-section::before {
+  content: "";
+
+  position: absolute;
+
+  z-index: 0;
+
+  top: 30px;
+  right: -5%;
+  bottom: 30px;
+  left: -5%;
+
+  background: #2b2b2b;
+
+  clip-path: polygon(
+    0 22%,
+    100% 0,
+    100% 78%,
+    0 100%
+  );
+}
+
+
+/* =========================================================
+   LIMITED EDITION CONTENT
+   ========================================================= */
+
+.limited-edition-content,
+.limited-jacket,
+.limited-vehicle {
+  position: relative;
+
+  z-index: 2;
+}
+
+
+/* =========================================================
+   LIMITED TEXT
+   ========================================================= */
+
+.limited-edition-content {
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  max-width: 280px;
+
+  gap: 8px;
+}
+
+
+.limited-label {
+  color: var(--tm-orange);
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  line-height: 1.1;
+
+  text-transform: uppercase;
+}
+
+
+.limited-description {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 7px;
+
+  font-weight: 700;
+
+  line-height: 1.4;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   LIMITED JACKET
+   ========================================================= */
+
+.limited-jacket {
+  width: 100%;
+
+  height: 220px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  overflow: visible;
+
+  background: transparent;
+  max-width: 800px;
+
+  width: calc(100% - 50%);
+  
+}
+
+
+.limited-jacket img {
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: contain;
+
+  transition: transform 0.35s ease;
+  max-width: 410px;
+
+  width: calc(100% - 12%);
+}
+
+
+.limited-jacket:hover img {
+  transform: scale(1.04);
+}
+
+
+/* =========================================================
+   LIMITED VEHICLE
+   ========================================================= */
+
+.limited-vehicle {
+  width: 100%;
+
+  height: 250px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  overflow: visible;
+
+  background: transparent;
+}
+
+
+.limited-vehicle img {
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: contain;
+
+  object-position: center;
+
+  transition: transform 0.35s ease;
+}
+
+
+.limited-vehicle:hover img {
+  transform: scale(1.03);
+}
+
+
+/* =========================================================
+   GEAR SECTION
+   ========================================================= */
+
+.gear-section {
+  width: 100%;
+
+  padding: 65px 5% 60px;
+
+  background: #080808;
+}
+
+
+/* =========================================================
+   GEAR HEADING
+   ========================================================= */
+
+.gear-heading {
+  margin: 0 auto 38px;
+
+  text-align: center;
+}
+
+
+.gear-heading h2 {
+  margin: 0 0 10px;
+
+  color: #ffffff;
+
+  font-size: 17px;
+
+  font-weight: 700;
+
+  line-height: 1.1;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.05em;
+}
+
+
+.gear-heading p {
+  width: min(430px, 100%);
+
+  margin: 0 auto;
+
+  color: #ffffff;
+
+  font-size: 8px;
+
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   MERCHANDISE GRID
+   ========================================================= */
+
+.merchandise-grid {
+  width: min(920px, 100%);
+
+  margin: 0 auto 30px;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 28px;
+}
+
+
+/* =========================================================
+   MERCHANDISE CARD
+   ========================================================= */
+
+.merchandise-card {
+  min-width: 0;
+
+  overflow: hidden;
+
+  background: #292929;
+
+  border: none;
+
+  border-radius: 9px;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+
+.merchandise-card:hover {
+  background: #303030;
+
+  transform: translateY(-4px);
+}
+
+
+/* =========================================================
+   MERCHANDISE IMAGE
+   ========================================================= */
+
+.merchandise-image-wrapper {
+  width: 100%;
+
+  height: 135px;
+
+  overflow: hidden;
+
+  background: #bfc3c6;
+}
+
+
+.merchandise-image {
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  transition: transform 0.35s ease;
+}
+
+
+.merchandise-card:hover .merchandise-image {
+  transform: scale(1.04);
+}
+
+
+/* =========================================================
+   MERCHANDISE CONTENT
+   ========================================================= */
+
+.merchandise-content {
+  padding: 12px 12px 13px;
+}
+
+
+.merchandise-content h3 {
+  margin: 0 0 8px;
+
+  color: #ffffff;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  line-height: 1.2;
+
+  text-transform: uppercase;
+}
+
+
+.merchandise-content p {
+  margin: 0;
+
+  color: #eeeeee;
+
+  font-size: 7px;
+
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   MERCHANDISE BOTTOM
+   ========================================================= */
+
+.merchandise-bottom {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-top: 12px;
+
+  padding-top: 9px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+.merchandise-price {
+  display: flex;
+
+  flex-direction: row;
+
+  align-items: center;
+
+  gap: 4px;
+}
+
+
+.merchandise-price span {
+  color: #ffffff;
+
+  font-size: 6px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+}
+
+
+.merchandise-price strong {
+  color: var(--tm-orange);
+
+  font-size: 8px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   MERCHANDISE DETAILS BUTTON
+   ========================================================= */
+
+.merchandise-details-button {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 5px;
+
+  min-height: 26px;
+
+  padding: 0 9px;
+
+  color: #ffffff;
+
+  background: var(--tm-orange);
+
+  border: 1px solid var(--tm-orange);
+
+  border-radius: 4px;
+
+  font-size: 6px;
+
+  font-weight: 700;
+
+  line-height: 1;
+
+  text-transform: uppercase;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+
+  transition: all 0.2s ease;
+}
+
+
+.merchandise-details-button:hover {
+  background: var(--tm-orange-hover);
+
+  border-color: var(--tm-orange-hover);
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   SHOP ALL MERCHANDISE
+   ========================================================= */
+
+.shop-merchandise-wrapper {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+
+.shop-merchandise-button {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 7px;
+
+  min-height: 29px;
+
+  padding: 0 17px;
+
+  color: #ffffff;
+
+  background: #292929;
+
+  border: none;
+
+  border-radius: 4px;
+
+  font-size: 6px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+
+.shop-merchandise-button:hover {
+  background: #3a3a3a;
+
+  color: #ffffff;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+  .products-hero {
+    height: 500px;
+  }
+
+.products-hero-image {
+  top: 0;
+  height: 100%;
+}
+
+
+.products-hero-overlay {
+  top: 0;
+  height: 100%;
+}
+
+  .products-hero-content {
+    left: 5%;
+
+    bottom: 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 22px;
+  }
+
+  .vehicle-grid,
+  .merchandise-grid {
+    gap: 20px;
+  }
+
+  .limited-edition-section {
+    grid-template-columns: 1fr 0.8fr 1.4fr;
+
+    min-height: 290px;
+
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .limited-jacket {
+    height: 190px;
+  }
+
+  .limited-vehicle {
+    height: 220px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+  .products-hero {
+    height: 430px;
+  }
+
+  .products-hero-image {
+    top: 55px;
+
+    height: calc(100% - 55px);
+  }
+
+ .products-hero-image {
+  top: 0;
+  height: 100%;
+}
+
+.products-hero-overlay {
+  top: 0;
+  height: 100%;
+}
+
+  .products-hero-content {
+    left: 20px;
+
+    bottom: 40px;
+
+    width: 260px;
+
+    max-width: calc(100% - 110px);
+  }
+
+  .hero-text h1 {
+    font-size: 18px;
+
+    line-height: 1.1;
+  }
+
+  .hero-text p {
+    max-width: 250px;
+
+    font-size: 8px;
+  }
+
+  .find-car-button {
+    right: 20px;
+
+    bottom: 35px;
+  }
+
+  .featured-section {
+    padding: 45px 20px;
+  }
+
+  .featured-title {
+    margin-bottom: 28px;
+  }
+
+  .featured-title span {
+    font-size: 16px;
+  }
+
+  .vehicle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+  }
+
+  .vehicle-image-wrapper {
+    height: 115px;
+  }
+
+  .vehicle-card-content {
+    padding: 11px;
+  }
+
+  .featured-buttons {
+    gap: 10px;
+  }
+
+
+  /* Limited Edition */
+
+  .limited-edition-section {
+    min-height: auto;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 5px;
+
+    padding: 60px 20px;
+  }
+
+  .limited-edition-section::before {
+    top: 30px;
+
+    bottom: 30px;
+
+    clip-path: polygon(
+      0 18%,
+      100% 0,
+      100% 82%,
+      0 100%
+    );
+  }
+
+  .limited-edition-content {
+    grid-column: 1 / -1;
+
+    max-width: 260px;
+
+    margin-bottom: 5px;
+  }
+
+  .limited-label {
+    font-size: 11px;
+  }
+
+  .limited-description {
+    font-size: 7px;
+  }
+
+  .limited-jacket {
+    height: 180px;
+  }
+
+  .limited-vehicle {
+    height: 190px;
+  }
+
+
+  /* Gear */
+
+  .gear-section {
+    padding: 50px 20px;
+  }
+
+  .gear-heading {
+    margin-bottom: 30px;
+  }
+
+  .gear-heading h2 {
+    font-size: 16px;
+  }
+
+  .gear-heading p {
+    font-size: 8px;
+  }
+
+  .merchandise-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+  }
+
+  .merchandise-image-wrapper {
+    height: 125px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+  .products-hero {
+    height: 390px;
+  }
+
+ .products-hero-image {
+  top: 0;
+  height: 100%;
+}
+
+.products-hero-overlay {
+  top: 0;
+  height: 100%;
+}
+  .products-hero-content {
+    left: 18px;
+
+    bottom: 32px;
+
+    width: 250px;
+
+    max-width: calc(100% - 100px);
+  }
+
+  .hero-text h1 {
+    font-size: 17px;
+  }
+
+  .hero-text p {
+    max-width: 220px;
+
+    font-size: 7px;
+  }
+
+  .find-car-button {
+    right: 16px;
+
+    bottom: 27px;
+  }
+
+  .find-car-icon {
+    width: 29px;
+
+    height: 29px;
+  }
+
+  .find-car-text {
+    font-size: 6px;
+  }
+
+
+  /* Featured */
+
+  .featured-section {
+    padding: 40px 15px;
+  }
+
+  .featured-title span {
+    font-size: 14px;
+  }
+
+  .vehicle-grid {
+    grid-template-columns: 1fr;
+
+    width: min(310px, 100%);
+
+    gap: 18px;
+  }
+
+  .vehicle-image-wrapper {
+    height: 160px;
+  }
+
+  .vehicle-card-content {
+    padding: 13px;
+  }
+
+  .vehicle-card-content h3 {
+    font-size: 10px;
+  }
+
+  .vehicle-description {
+    font-size: 8px;
+  }
+
+  .vehicle-spec {
+    font-size: 7px;
+  }
+
+  .featured-buttons {
+    flex-direction: row;
+
+    gap: 8px;
+  }
+
+  .explore-models-button,
+  .join-movement-button {
+    width: auto;
+  }
+
+
+  /* Limited Edition */
+
+  .limited-edition-section {
+    grid-template-columns: 1fr;
+
+    padding: 55px 20px;
+  }
+
+  .limited-edition-content {
+    grid-column: auto;
+
+    max-width: 280px;
+
+    margin: 0 auto;
+
+    text-align: left;
+  }
+
+  .limited-jacket {
+    height: 210px;
+  }
+
+  .limited-vehicle {
+    height: 210px;
+  }
+
+
+  /* Gear */
+
+  .gear-section {
+    padding: 45px 15px;
+  }
+
+  .merchandise-grid {
+    grid-template-columns: 1fr;
+
+    width: min(310px, 100%);
+
+    gap: 18px;
+  }
+
+  .merchandise-image-wrapper {
+    height: 180px;
+  }
+
+  .merchandise-card {
+    width: 100%;
+  }
+}
+

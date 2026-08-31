@@ -1,19 +1,27 @@
+import {
+  ArrowLeft,
+  ArrowRight,
+  ChartNoAxesCombined,
+  LockKeyhole,
+  RefreshCw,
+} from "lucide-react";
+
 const valueCards = [
   {
     title: "STATUS",
-    icon: "↗",
+    icon: ChartNoAxesCombined,
     heading: "THE NEXT CLASS STARTS HERE",
-    text: "Ownership is exclusive access. Drive a symbol of future success and join an elite circle through the Tiger Motors Racing Academy and members-only inner circle.",
+    text: "Ownership is exclusive access. Drive a symbol of future success and join an elite circle through the Tiger Motors Racing Academy and members only inner circle.",
   },
   {
     title: "SECURITY",
-    icon: "♙",
-    heading: "ENGINEERED FOR TOMORROW’S PEACE OF MIND.",
-    text: "Beyond a state-of-the-art chassis, our security is future-proof. Advanced software safeguards your data and investment, ensuring best-in-class safety and privacy on every drive.",
+    icon: LockKeyhole,
+    heading: "ENGINEERED FOR TOMORROW'S PEACE OF MIND.",
+    text: "Beyond a state-of-the-art chassis, our security is future-proof. Advanced software safeguards your data and investment, ensuring best in class safety and privacy on every drive.",
   },
   {
     title: "TRUST & SEAMLESSNESS",
-    icon: "↪",
+    icon: RefreshCw,
     heading: "YOUR OWNERSHIP, SIMPLIFIED",
     text: "From online customization to subscription maintenance and seamless digital integration, every step of your ownership is designed to be hassle-free.",
   },
@@ -23,7 +31,7 @@ const blogPosts = [
   {
     image: "/img%20Tiger%20Motors/5 eletric ways.jpg",
     title: "5 WAYS ELECTRIC RACING IS TAKING OVER CAMPUSES",
-    text: "Driving the Tiger Model 1 makes me feel like I’m part of the future. It’s not just the speed, it’s the confidence that comes with knowing I’m driving something safe, electric, and ahead of its time. People notice, and that’s a feeling you can’t buy anywhere else.",
+    text: "Driving the Tiger Model 1 makes me feel like I'm part of the future. It's not just the speed, it's the confidence that comes with knowing I’m driving something safe, electric, and ahead of its time. People notice, and that’s a feeling you can’t buy anywhere else.",
     date: "Sept 25, 2025 · 6 min read",
   },
   {
@@ -56,7 +64,9 @@ function Features() {
           {valueCards.map((card) => (
             <article className="value-card" key={card.title}>
               <h3>{card.title}</h3>
-              <span className="value-icon">{card.icon}</span>
+              <span className="value-icon">
+                <card.icon size={34} strokeWidth={1.8} aria-hidden="true" />
+              </span>
               <h4>{card.heading}</h4>
               <p>{card.text}</p>
 
@@ -76,8 +86,8 @@ function Features() {
         </div>
 
         <div className="car-stage">
-          <button className="car-arrow left-arrow" type="button">
-            ←
+          <button className="car-arrow left-arrow" type="button" aria-label="Previous car">
+            <ArrowLeft size={18} aria-hidden="true" />
           </button>
 
           <img
@@ -86,8 +96,8 @@ function Features() {
             alt="Tiger Type R electric car"
           />
 
-          <button className="car-arrow right-arrow" type="button">
-            →
+          <button className="car-arrow right-arrow" type="button" aria-label="Next car">
+            <ArrowRight size={18} aria-hidden="true" />
           </button>
         </div>
 
@@ -100,7 +110,9 @@ function Features() {
             <span>631 Horsepower</span>
           </div>
 
-          <button type="button">VIEW DETAILS →</button>
+          <button type="button">
+            VIEW DETAILS <ArrowRight size={13} aria-hidden="true" />
+          </button>
         </div>
       </section>
 
@@ -121,7 +133,9 @@ function Features() {
                 <small>{post.date}</small>
               </div>
 
-              <a href="#read-more">READ MORE →</a>
+              <a href="#read-more">
+                READ MORE <ArrowRight size={13} aria-hidden="true" />
+              </a>
             </article>
           ))}
         </div>
@@ -138,7 +152,7 @@ function Features() {
 
         <div className="vip-banner">
           <img
-            src="/img%20Tiger%20Motors/vip-banner.jpg"
+            src="/img%20Tiger%20Motors/get.jpg"
             alt="Tiger Motors VIP electric car"
           />
 

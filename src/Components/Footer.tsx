@@ -1,3 +1,10 @@
+import {
+  FaThreads,
+  FaXTwitter,
+  FaFacebookF,
+  FaLinkedinIn,
+} from "react-icons/fa6";
+
 function Footer() {
   return (
     <footer className="footer" id="contact">
@@ -11,14 +18,8 @@ function Footer() {
           <a href="mailto:support@tigermotors.com">
             ✉ SUPPORT@TIGERMOTORS.COM
           </a>
-
-          <a href="tel:+263777123456">
-            ☎ +263 (0) 777 123 4567
-          </a>
-
-          <a href="tel:+263772354678">
-            ☎ +263 (0) 772 354 678
-          </a>
+          <a href="tel:+263777123456">☎ +263 (0) 777 123 4567</a>
+          <a href="tel:+263772354678">☎ +263 (0) 772 354 678</a>
         </div>
 
         <nav className="footer-links">
@@ -26,15 +27,15 @@ function Footer() {
           <a href="#products">PRODUCTS</a>
           <a href="#blog">BLOG</a>
           <a href="#about">ABOUT</a>
-          <a href="#contact">CONTACT</a>
+          <a href="/contact">CONTACT</a>
           <a href="#faq">FAQ</a>
         </nav>
 
         <div className="footer-socials">
-          <a href="#instagram" aria-label="Instagram">◎</a>
-          <a href="#x" aria-label="X">𝕏</a>
-          <a href="#facebook" aria-label="Facebook">f</a>
-          <a href="#linkedin" aria-label="LinkedIn">in</a>
+          <a href="#threads" aria-label="Threads"><FaThreads /></a>
+          <a href="#x" aria-label="X"><FaXTwitter /></a>
+          <a href="#facebook" aria-label="Facebook"><FaFacebookF /></a>
+          <a href="#linkedin" aria-label="LinkedIn"><FaLinkedinIn /></a>
         </div>
 
         <div className="footer-bottom">
@@ -43,11 +44,12 @@ function Footer() {
             <a href="#privacy">Privacy Policy</a>
             <a href="#cookies">Cookie Settings</a>
           </div>
-
           <p>©2025 Tiger Motors. All Rights Reserved.</p>
         </div>
 
-        <a className="back-to-top" href="#home">↑<span>BACK TO TOP</span></a>
+        <a className="back-to-top" href="#home">
+          ↑ <span>BACK TO TOP</span>
+        </a>
       </div>
     </footer>
   );

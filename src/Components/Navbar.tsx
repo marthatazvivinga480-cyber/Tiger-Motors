@@ -1,22 +1,26 @@
+import { Link, useLocation } from "react-router-dom";
+
 function Navbar() {
+  const location = useLocation();
+
   return (
     <header className="navbar">
-      <a className="logo" href="/">
+      <Link className="logo" to="/">
         TIGER MOTORS
-      </a>
+      </Link>
 
       <nav className="nav-links">
-        <a className="active" href="#home">HOME</a>
-        <a href="#products">PRODUCTS</a>
-        <a href="#blog">BLOG</a>
-        <a href="#about">ABOUT</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">CONTACT</a>
+        <Link className={location.pathname === "/" ? "active" : ""} to="/">HOME</Link>
+        <Link className={location.pathname === "/products" ? "active" : ""} to="/products">PRODUCTS</Link>
+        <Link className={location.pathname === "/blog" ? "active" : ""} to="/blog">BLOG</Link>
+        <Link className={location.pathname === "/about" ? "active" : ""} to="/about">ABOUT</Link>
+        <Link className={location.pathname === "/faq" ? "active" : ""} to="/faq">FAQ</Link>
+        <Link className={location.pathname === "/contact" ? "active" : ""} to="/contact">CONTACT</Link>
       </nav>
 
-      <a className="appointment-btn" href="#appointment">
+      <Link className="appointment-btn" to="/contact">
         JOIN THE MOMENT <span>→</span>
-      </a>
+      </Link>
     </header>
   );
 }
