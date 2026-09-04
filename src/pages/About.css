@@ -4,10 +4,11 @@
   font-family: Arial, sans-serif;
   min-height: 100vh;
   overflow-x: hidden;
+  overflow-y: auto;
 }
 
 .about-nav {
-  position: sticky;
+  position: relative;
   top: 0;
   z-index: 1000;
 
@@ -65,13 +66,13 @@
   align-items: center;
   justify-content: center;
 
-  padding: 12px 16px;
+  padding: clamp(10px 14px, 2vw 2vw, 12px 16px);
 
   border: 1px solid #ff5a00;
   border-radius: 10px;
 
   color: #fff;
-  font-size: 0.68rem;
+  font-size: clamp(0.6rem, 1vw, 0.72rem);
   font-weight: bold;
   text-decoration: none;
   white-space: nowrap;
@@ -114,6 +115,41 @@
       center / cover no-repeat;
 }
 
+.scroll-indicator {
+  position: absolute;
+  bottom: 40px;
+  right: max(4%, calc((100% - 1200px) / 2));
+  
+  width: 40px;
+  height: 40px;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  
+  cursor: pointer;
+  animation: bounce 2s infinite;
+}
+
+.scroll-indicator svg {
+  width: 20px;
+  height: 20px;
+  color: rgba(255, 255, 255, 0.8);
+  stroke-width: 2.5;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
 .about-hero-text {
   position: absolute;
 
@@ -131,6 +167,7 @@
   font-weight: 400;
   letter-spacing: 0.02em;
 }
+
 
 .about-hero-text h1 {
   font-size: clamp(2rem, 4vw, 3.5rem);
@@ -171,7 +208,10 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 28px;
+  
 }
+
+
 
 .about-card {
   min-height: 220px;
@@ -184,7 +224,10 @@
 
   border-radius: 15px;
 
-  background: #303030;
+  background:
+    linear-gradient(rgba(24, 24, 24, 0.72), rgba(24, 24, 24, 0.72)),
+    url("/Tiger Motors About img/abstract racing tire tracks print marks background 1.png")
+      center / cover no-repeat;
 }
 
 .about-card span {
@@ -224,22 +267,44 @@
 
 .partner-list {
   display: flex;
-  align-items: center;
-  justify-content: space-around;
-
-  flex-wrap: wrap;
-  gap: 28px;
-
+  overflow: hidden;
   margin-top: 35px;
-
-  color: #aaa;
-  font-size: 0.7rem;
-  font-weight: bold;
+  gap: 30px;
 }
 
-.partner-list span {
+.partner-group {
+  display: flex;
+  flex: 0 0 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  animation: partner-scroll 24s linear infinite;
+}
+
+.partner-list img {
+  display: block;
+  width: auto;
+  max-width: 105px;
+  height: 42px;
+  object-fit: contain;
+  filter: grayscale(1);
   opacity: 0.7;
-  white-space: nowrap;
+}
+
+@keyframes partner-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .partner-group {
+    animation-play-state: paused;
+  }
 }
 
 .team-grid {
@@ -608,12 +673,16 @@
   }
 
   .partner-list {
-    gap: 20px;
     margin-top: 25px;
   }
 
-  .partner-list span {
-    font-size: 0.6rem;
+  .partner-group {
+    gap: 20px;
+  }
+
+  .partner-list img {
+    max-width: 82px;
+    height: 34px;
   }
 
 

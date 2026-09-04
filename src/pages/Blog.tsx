@@ -90,11 +90,11 @@ function Blog() {
           />
 
           <div className="blog-hero-overlay">
-            <span>TIGER MOTORS</span>
+            
 
-            <h1>
+            <h2>
               TIGER MOTORS BLOG
-            </h1>
+            </h2>
 
             <p>
               Stories of speed, style and innovation 
@@ -109,17 +109,6 @@ function Blog() {
         <section className="blog-intro">
           <div className="blog-intro-text">
             <span className="blog-label">TIGER MOTORS BLOG</span>
-
-            <h2>
-              STORIES THAT
-              <br />
-              MOVE YOU
-            </h2>
-
-            <p>
-              Explore the latest automotive news, technology, design and
-              innovations from Tiger Motors.
-            </p>
           </div>
 
           <button

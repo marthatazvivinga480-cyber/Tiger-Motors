@@ -1,0 +1,29 @@
+/*.navbar-join-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 42px;
+  padding: 0 20px;
+
+  background: #ff4d00;
+  color: #ffffff;
+
+  border: none;
+
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.navbar-join-button:hover {
+  background: #ff6500;
+  transform: translateY(-1px);
+}*/

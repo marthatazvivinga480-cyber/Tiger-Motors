@@ -19,7 +19,7 @@ function FAQ() {
 
       <section className="faq-section">
         <div className="faq-header">
-          <h1>FREQUENTLY ASKED QUESTIONS</h1>
+          <h2>FREQUENTLY ASKED QUESTIONS</h2>
 
           <p>
             Everything you need to know about Tiger Motors cars,
@@ -95,7 +95,7 @@ function FAQ() {
               <ShieldCheck size={16} />
             </div>
 
-            <h3>WHAT IF I CAN’T AFFORD A CAR YET?</h3>
+            <h3>WHAT IF I CAN'T AFFORD A CAR YET?</h3>
 
             <p>
               You can still join the movement with our

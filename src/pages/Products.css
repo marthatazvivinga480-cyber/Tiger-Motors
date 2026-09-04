@@ -15,6 +15,7 @@
 
   width: 100%;
   min-height: 100vh;
+  position: relative;
 
   background: var(--tm-black);
   color: var(--tm-white);
@@ -22,6 +23,7 @@
   font-family: Arial, Helvetica, sans-serif;
 
   overflow-x: hidden;
+  overflow-y: auto;
 }
 
 
@@ -33,9 +35,10 @@
   position: relative;
 
   width: 100%;
-  min-height: 850px;
+  margin: 0;
+  min-height: clamp(560px, 56.25vw, 850px);
   overflow: hidden;
-   background-size: cover;
+  background-size: cover;
   box-sizing: border-box;
   
   background-position: center;
@@ -86,7 +89,7 @@
     Contain keeps the original proportions
     and prevents unwanted cropping.
   */
-  object-fit: contain;
+  object-fit: cover;
   object-position: center center;
 }
 
@@ -648,17 +651,17 @@
 
   width: 100%;
 
-  min-height: 310px;
+  min-height: 430px;
 
   display: grid;
 
-  grid-template-columns: 1fr 0.9fr 1.6fr;
+  grid-template-columns: 42% 58%;
 
   align-items: center;
 
-  gap: 20px;
+  gap: 10px;
 
-  padding: 45px 5%;
+  padding: 42px 6%;
 
   overflow: hidden;
 
@@ -677,17 +680,17 @@
 
   z-index: 0;
 
-  top: 30px;
+  top: 0;
   right: -5%;
-  bottom: 30px;
+  bottom: 0;
   left: -5%;
 
   background: #2b2b2b;
 
   clip-path: polygon(
-    0 22%,
+    0 34%,
     100% 0,
-    100% 78%,
+    100% 74%,
     0 100%
   );
 }
@@ -717,16 +720,18 @@
 
   justify-content: center;
 
-  max-width: 280px;
+  max-width: 500px;
 
-  gap: 8px;
+  gap: 10px;
+
+  transform: translateY(72px);
 }
 
 
 .limited-label {
   color: var(--tm-orange);
 
-  font-size: 13px;
+  font-size: 30px;
 
   font-weight: 700;
 
@@ -741,7 +746,7 @@
 
   color: #ffffff;
 
-  font-size: 7px;
+  font-size: 10px;
 
   font-weight: 700;
 
@@ -758,37 +763,34 @@
 .limited-jacket {
   width: 100%;
 
-  height: 220px;
+  height: 235px;
+
+  transform: translateY(-18px);
 
   display: flex;
 
   align-items: center;
 
-  justify-content: center;
+  justify-content: flex-start;
 
   overflow: visible;
 
   background: transparent;
-  max-width: 800px;
-
-  width: calc(100% - 50%);
-  
+  max-width: 290px;
 }
 
 
 .limited-jacket img {
   display: block;
 
-  width: 100%;
+  width: 90%;
 
-  height: 100%;
+  height: 90%;
 
   object-fit: contain;
 
   transition: transform 0.35s ease;
-  max-width: 410px;
-
-  width: calc(100% - 12%);
+  max-width: 100%;
 }
 
 
@@ -804,7 +806,7 @@
 .limited-vehicle {
   width: 100%;
 
-  height: 250px;
+  height: 360px;
 
   display: flex;
 
@@ -1200,16 +1202,24 @@
   }
 
   .limited-edition-section {
-    grid-template-columns: 1fr 0.8fr 1.4fr;
+    grid-template-columns: 1fr 1.4fr;
 
-    min-height: 290px;
+    min-height: 330px;
 
     padding-left: 5%;
     padding-right: 5%;
   }
 
+  .limited-label {
+    font-size: 22px;
+  }
+
+  .limited-description {
+    font-size: 8px;
+  }
+
   .limited-jacket {
-    height: 190px;
+    height: 170px;
   }
 
   .limited-vehicle {
@@ -1344,7 +1354,7 @@
   }
 
   .limited-jacket {
-    height: 180px;
+    height: 170px;
   }
 
   .limited-vehicle {
@@ -1379,6 +1389,14 @@
   .merchandise-image-wrapper {
     height: 125px;
   }
+}
+
+
+/* Keep all Products page paragraphs consistent with the About page. */
+.products-page p {
+  font-family: Arial, sans-serif;
+  font-size: 0.76rem;
+  line-height: 1.5;
 }
 
 

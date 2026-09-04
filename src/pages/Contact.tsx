@@ -15,9 +15,9 @@ function Contact() {
       <Navbar />
       <section className="contact-hero">
         <div className="contact-hero-content">
-          <span>GET IN TOUCH</span>
+          
 
-          <h1>GET IN TOUCH WITH TIGER MOTORS</h1>
+          <h2>GET IN TOUCH WITH TIGER MOTORS</h2>
 
           <p>
             Have a question or need support? We're here to help

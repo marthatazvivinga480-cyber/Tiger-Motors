@@ -51,9 +51,11 @@ const blogPosts = [
 function Features() {
   return (
     <section className="features-page" id="products">
+      {/* VALUES */}
       <section className="values-section">
         <div className="section-heading">
           <h2>OUR VALUES DRIVE US FORWARD</h2>
+
           <p>
             At Tiger Motors, we build more than electric race cars, we build
             trust, ambition and a future driven by innovation.
@@ -61,24 +63,39 @@ function Features() {
         </div>
 
         <div className="values-grid">
-          {valueCards.map((card) => (
-            <article className="value-card" key={card.title}>
-              <h3>{card.title}</h3>
-              <span className="value-icon">
-                <card.icon size={34} strokeWidth={1.8} aria-hidden="true" />
-              </span>
-              <h4>{card.heading}</h4>
-              <p>{card.text}</p>
+          {valueCards.map((card) => {
+            const Icon = card.icon;
 
-              <button type="button">JOIN THE INNER CIRCLE</button>
-            </article>
-          ))}
+            return (
+              <article className="value-card" key={card.title}>
+                <h3>{card.title}</h3>
+
+                <span className="value-icon">
+                  <Icon
+                    size={34}
+                    strokeWidth={1.8}
+                    aria-hidden="true"
+                  />
+                </span>
+
+                <h4>{card.heading}</h4>
+
+                <p>{card.text}</p>
+
+                <button type="button">
+                  JOIN THE INNER CIRCLE
+                </button>
+              </article>
+            );
+          })}
         </div>
       </section>
 
+      {/* CARS */}
       <section className="cars-section">
         <div className="section-heading">
           <h2>OUR CARS, YOUR STATEMENT</h2>
+
           <p>
             Explore the electric race cars redefining speed, safety, and
             ambition for the next generation.
@@ -86,7 +103,11 @@ function Features() {
         </div>
 
         <div className="car-stage">
-          <button className="car-arrow left-arrow" type="button" aria-label="Previous car">
+          <button
+            className="car-arrow left-arrow"
+            type="button"
+            aria-label="Previous car"
+          >
             <ArrowLeft size={18} aria-hidden="true" />
           </button>
 
@@ -96,30 +117,41 @@ function Features() {
             alt="Tiger Type R electric car"
           />
 
-          <button className="car-arrow right-arrow" type="button" aria-label="Next car">
+          <button
+            className="car-arrow right-arrow"
+            type="button"
+            aria-label="Next car"
+          >
             <ArrowRight size={18} aria-hidden="true" />
           </button>
         </div>
 
         <div className="car-details">
-          <div>
+          <div className="car-info">
             <h3>TIGER TYPE - R</h3>
+
             <p>Pure speed. Electrified.</p>
+
             <span>0–100km/hr in 4.5s</span>
             <span>Battery range (500km per charge)</span>
             <span>631 Horsepower</span>
           </div>
 
-          <button type="button">
-            VIEW DETAILS <ArrowRight size={13} aria-hidden="true" />
+          <button type="button" className="view-details-btn">
+            <span>VIEW DETAILS</span>
+            <ArrowRight size={13} aria-hidden="true" />
           </button>
         </div>
       </section>
 
+      {/* BLOG */}
       <section className="blog-section" id="blog">
         <div className="section-heading">
           <h2>FROM THE BLOG</h2>
-          <p>Insights on electric racing, innovation and the Tiger lifestyle</p>
+
+          <p>
+            Insights on electric racing, innovation and the Tiger lifestyle
+          </p>
         </div>
 
         <div className="blog-grid">
@@ -129,21 +161,28 @@ function Features() {
 
               <div className="blog-card-content">
                 <h3>{post.title}</h3>
+
                 <p>{post.text}</p>
+
                 <small>{post.date}</small>
               </div>
 
               <a href="#read-more">
-                READ MORE <ArrowRight size={13} aria-hidden="true" />
+                <span>READ MORE</span>
+                <ArrowRight size={13} aria-hidden="true" />
               </a>
             </article>
           ))}
         </div>
       </section>
 
+      {/* VIP */}
       <section className="vip-section">
         <div className="section-heading">
-          <h2>GET EXCLUSIVE UPDATES. JOIN THE TIGER MOTORS VIP LIST</h2>
+          <h2>
+            GET EXCLUSIVE UPDATES. JOIN THE TIGER MOTORS VIP LIST
+          </h2>
+
           <p>
             Subscribe with your email and be the first to hear about new cars,
             events, and exclusive offers.
@@ -156,13 +195,20 @@ function Features() {
             alt="Tiger Motors VIP electric car"
           />
 
+          <div className="vip-overlay" />
+
           <form className="vip-form">
             <input
               type="email"
+              name="email"
               placeholder="ENTER YOUR EMAIL ADDRESS"
               aria-label="Email address"
+              autoComplete="email"
             />
-            <button type="submit">SUBSCRIBE NOW</button>
+
+            <button type="submit">
+              SUBSCRIBE NOW
+            </button>
           </form>
         </div>
       </section>

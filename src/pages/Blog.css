@@ -11,6 +11,7 @@
   color: #ffffff;
 
   overflow-x: hidden;
+  overflow-y: auto;
 
   font-family: Arial, sans-serif;
 }
@@ -220,45 +221,35 @@
 ========================================= */
 
 .blog-top-button {
-  flex-shrink: 0;
-
+  min-height: 38px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #ff5a00;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
   display: inline-flex;
-
   align-items: center;
   justify-content: center;
-
   gap: 8px;
-
-  border-radius: 10px;
-
-  background: #ff4d00;
-
-  color: #ffffff;
-
-  padding: 11px 21px;
-
-  font-size: 8px;
-
-  font-weight: 700;
-
-  letter-spacing: 0.5px;
-
-  cursor: pointer;
-
-  transition:
-    background 0.2s ease,
-    transform 0.2s ease;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.blog-top-button span {
-  font-size: 11px;
-}
-
-.blog-top-button:hover {
-  background: #e64400;
-
+.blog-top-button:hover,
+.read-more:hover {
+  background: #e04e00;
   transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(255, 90, 0, 0.35);
 }
+
+.button-arrow {
+  display: inline-block;
+  font-size: 0.9rem;
+  transition: transform 0.2s ease;
+}
+
 
 /* =========================================
    BLOG CONTENT
@@ -315,13 +306,13 @@
 
   padding: 6px 0;
 
-  color: #666666;
+  color: #d1d5db;
 
-  font-size: 8px;
+  font-size: 0.76rem;
 
   font-weight: 700;
 
-  letter-spacing: 0.8px;
+  letter-spacing: 0.08em;
 
   white-space: nowrap;
 
@@ -331,7 +322,7 @@
 }
 
 .blog-categories button:hover {
-  color: #ffffff;
+  color: #ff5a00;
 }
 
 .blog-categories button.active {
@@ -514,7 +505,7 @@
 }
 
 .blog-card p {
-  font-size: 0.68rem;
+  font-size: clamp(0.65rem, 1.1vw, 0.76rem);
 
   line-height: 1.35;
 
@@ -540,48 +531,25 @@
 
 .read-more {
   width: auto;
-
-  border: 0;
-
-  border-radius: 5px;
-
-  background: #ff5a00;
-
-  color: white;
-
-  font-family: Impact, "Arial Narrow", sans-serif;
-
-  font-size: 0.65rem;
-
-  font-weight: 400;
-
-  padding: 12px 8px;
-
-  cursor: pointer;
-
+  min-height: 38px;
   margin: auto 10px 10px;
-
-  display: flex;
-
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #ff5a00;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  display: inline-flex;
   align-items: center;
-
   justify-content: center;
-
   gap: 8px;
-
-  transition:
-    background 0.2s ease,
-    transform 0.2s ease;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .read-more span {
   font-size: 0.8rem;
-}
-
-.read-more:hover {
-  background: #e64400;
-
-  transform: translateY(-2px);
 }
 
 .blog-card small {
@@ -589,7 +557,7 @@
 
   color: #c4c4c4;
 
-  font-size: 0.57rem;
+  font-size: clamp(0.5rem, 0.85vw, 0.65rem);
 
   margin-top: 10px;
 
@@ -866,4 +834,13 @@
   .blog-card-content {
     padding: 14px;
   }
+}
+
+.blog-page .blog-hero-overlay p,
+.blog-page .blog-intro p,
+.blog-page .blog-card p,
+.blog-page .blog-empty p {
+  font-family: Arial, sans-serif;
+  font-size: 0.76rem;
+  line-height: 1.5;
 }

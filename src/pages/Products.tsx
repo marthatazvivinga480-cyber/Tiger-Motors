@@ -113,7 +113,7 @@ function Products() {
           NAVBAR
       ====================================================== */}
 
-      <Navbar />
+      <Navbar overlay />
 
 
       {/* =====================================================
@@ -321,23 +321,12 @@ function Products() {
             EXCLUSIVE RACING JACKET ONLY THIS SEMESTER
           </p>
 
-        </div>
-
-
-        {/* JACKET */}
-
-        <div className="limited-jacket">
-
-          {/*
-            TEMPORARY IMAGE:
-            Replace product1.png when you give me
-            the actual jacket filename.
-          */}
-
-          <img
-            src="/blog images/products images/product-jacket.png"
-            alt="Tiger Motors limited edition racing jacket"
-          />
+          <div className="limited-jacket">
+            <img
+              src="/blog images/products images/product-jacket.png"
+              alt="Tiger Motors limited edition racing jacket"
+            />
+          </div>
 
         </div>
 

@@ -7,6 +7,7 @@ import {
   UsersRound,
   Handshake,
   Flag,
+  ChevronDown,
 } from "lucide-react";
 
 import {
@@ -54,20 +55,35 @@ const team = [
   },
 ];
 
+const partnerLogos = [
+  "logo1.png",
+  "logo2.png",
+  "logo3.png",
+  "logo4.png",
+  "Logo 5.png",
+  "logo6.png",
+  "logo9.png",
+  "Logo10.png",
+];
+
 function About() {
   return (
     <main className="about-page">
-      <Navbar />
+      <Navbar overlay />
 
       <section className="about-hero">
 
         <div className="about-hero-text">
-          <h1>ABOUT TIGER MOTORS</h1>
+          <h2>ABOUT TIGER MOTORS</h2>
 
           <p>
             Born in Zimbabwe, built for the world. We create electric race
             cars and a lifestyle for the next generation.
           </p>
+        </div>
+
+        <div className="scroll-indicator" aria-hidden="true">
+          <ChevronDown />
         </div>
       </section>
 
@@ -133,10 +149,21 @@ function About() {
         <h2>TRUSTED & SUPPORTED BY</h2>
 
         <div className="partner-list">
-          <span>LOGOIPSUM</span>
-          <span>POWER MODULE</span>
-          <span>ULTRA RACING</span>
-          <span>LOGOIPSUM</span>
+          {[0, 1].map((group) => (
+            <div
+              className="partner-group"
+              key={group}
+              aria-hidden={group === 1}
+            >
+              {partnerLogos.map((logo) => (
+                <img
+                  key={logo}
+                  src={`/Tiger Motors About img/${logo}`}
+                  alt=""
+                />
+              ))}
+            </div>
+          ))}
         </div>
 
       </section>
