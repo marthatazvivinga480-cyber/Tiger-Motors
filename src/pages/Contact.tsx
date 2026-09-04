@@ -8,8 +8,26 @@ import {
   FaLinkedinIn,
 } from "react-icons/fa6";
 import { Mail, Phone } from "lucide-react";
+import { FormEvent, useState } from "react";
 
 function Contact() {
+  const [status, setStatus] = useState("");
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setStatus("SENDING...");
+
+    const form = new FormData(event.currentTarget);
+    const response = await fetch("http://localhost:5000/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(Object.fromEntries(form.entries())),
+    });
+
+    setStatus(response.ok ? "MESSAGE SENT" : "UNABLE TO SEND MESSAGE");
+    if (response.ok) event.currentTarget.reset();
+  }
+
   return (
     <main className="contact-page">
       <Navbar />
@@ -27,7 +45,7 @@ function Contact() {
 
       <section className="contact-section">
         <div className="contact-grid">
-          <form className="contact-form">
+          <form className="contact-form" onSubmit={handleSubmit}>
             <h2>HOW CAN WE HELP YOU?</h2>
 
             <div className="form-row">
@@ -36,6 +54,7 @@ function Contact() {
 
                 <input
                   id="name"
+                  name="name"
                   type="text"
                   placeholder="ENTER YOUR NAME"
                   required
@@ -47,6 +66,7 @@ function Contact() {
 
                 <input
                   id="email"
+                  name="email"
                   type="email"
                   placeholder="ENTER YOUR EMAIL"
                   required
@@ -57,7 +77,7 @@ function Contact() {
             <div className="form-group">
               <label htmlFor="subject">SUBJECT</label>
 
-              <select id="subject" defaultValue="" required>
+              <select id="subject" name="subject" defaultValue="" required>
                 <option value="" disabled>
                   SELECT A SUBJECT
                 </option>
@@ -85,6 +105,7 @@ function Contact() {
 
               <textarea
                 id="message"
+                name="message"
                 rows={7}
                 placeholder="TELL US HOW WE CAN HELP"
                 required
@@ -97,6 +118,7 @@ function Contact() {
             >
               SEND MESSAGE <span>→</span>
             </button>
+            {status && <p role="status">{status}</p>}
           </form>
 
           <div className="contact-info">
